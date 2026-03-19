@@ -1,0 +1,76 @@
+/* Genel sayfa */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Form container */
+.auth-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Form başlığı */
+.auth-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #343a40;
+}
+
+/* Input alanları */
+.auth-container input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    font-size: 14px;
+}
+
+/* Butonlar */
+.auth-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: none;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Kayıt/Giriş Butonları */
+.auth-container button[type="submit"] {
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+.auth-container button[type="submit"]:hover {
+    background-color: #0b5ed7;
+}
+
+/* Alternatif buton (register/login yönlendirme) */
+.auth-container button[type="button"] {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.auth-container button[type="button"]:hover {
+    background-color: #5c636a;
+}
+
+/* Hata mesajları */
+.auth-container .error {
+    color: #dc3545;
+    font-size: 13px;
+    margin-bottom: 10px;
+    text-align: center;
+}
